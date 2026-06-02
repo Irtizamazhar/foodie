@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="textPrimary">#F5F5F5</color>
+    <color name="textSecondary">#B0B0B0</color>
+    <color name="textHint">#757575</color>
+    <color name="surfaceCard">#1E1E2E</color>
+    <color name="surfaceBackground">#121218</color>
+    <color name="dividerColor">#2A2A3A</color>
+    <color name="shimmerBase">#2A2A3A</color>
+    <color name="shimmerHighlight">#3A3A4A</color>
+    <color name="backgroundGrey">#121218</color>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand palette -->
+    <color name="accentOrange">#FF5722</color>
+    <color name="accentRed">#E53935</color>
+    <color name="accentPrimary">#FF5722</color>
+    <color name="textPrimary">#1A1A2E</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textHint">#9E9E9E</color>
+    <color name="surfaceCard">#FFFFFF</color>
+    <color name="surfaceBackground">#F5F5F7</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="shimmerBase">#E8E8E8</color>
+    <color name="shimmerHighlight">#F5F5F5</color>
+    <color name="errorRed">#D32F2F</color>
+    <color name="successGreen">#2E7D32</color>
+    <color name="ratingGold">#FFB300</color>
+    <color name="badgeHot">#E53935</color>
+    <color name="badgeNew">#43A047</color>
+    <color name="freeDeliveryGreen">#2E7D32</color>
+    <color name="snackbarError">#B71C1C</color>
+
+    <!-- Legacy aliases (keep data layer references working) -->
+    <color name="mainPurple">#FF5722</color>
+    <color name="mainYellow">#FF5722</color>
+    <color name="backgroundGrey">#F5F5F7</color>
+    <color name="confirmationGreen">#2E7D32</color>
+    <color name="favoriteRed">#E53935</color>
+
+    <color name="passwordWeak">#D32F2F</color>
+    <color name="passwordMedium">#FF9800</color>
+    <color name="passwordStrong">#2E7D32</color>
+    <color name="avatarBg1">#FF5722</color>
+    <color name="avatarBg2">#E53935</color>
+    <color name="bottomNavInactive">#9E9E9E</color>
+</resources>

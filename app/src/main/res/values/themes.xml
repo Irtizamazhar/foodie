@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.FoodDeliveryApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accentOrange</item>
+        <item name="colorPrimaryVariant">@color/accentRed</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accentRed</item>
+        <item name="android:statusBarColor">@color/accentOrange</item>
+        <item name="android:navigationBarColor">@color/surfaceBackground</item>
+        <item name="android:windowBackground">@color/surfaceBackground</item>
+        <item name="fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.FoodDeliveryApp" parent="Base.Theme.FoodDeliveryApp" />
+
+    <style name="Theme.Foodie.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_gradient_auth</item>
+        <item name="android:statusBarColor">@color/accentOrange</item>
+        <item name="android:navigationBarColor">@color/accentRed</item>
+    </style>
+
+    <style name="Theme.Foodie.Auth" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_gradient_auth</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+</resources>

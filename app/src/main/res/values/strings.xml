@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Foodie</string>
+    <string name="app_logo">Foodie</string>
+    <string name="tagline">Delicious food, delivered fast 🍕</string>
+
+    <!-- Back4App / Parse — replace with your dashboard keys -->
+    <string name="parse_app_id">YOUR_BACK4APP_APP_ID</string>
+    <string name="parse_client_key">YOUR_BACK4APP_CLIENT_KEY</string>
+    <string name="parse_server_url">https://parseapi.back4app.com</string>
+
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="sign_in_continue">Sign in to continue</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="has_account">Already have an account? Login</string>
+    <string name="create_account">Create Account</string>
+    <string name="join_us">Join us and start ordering!</string>
+    <string name="terms_agree">I agree to Terms &amp; Conditions</string>
+    <string name="popular_dishes">Popular Dishes 🔥</string>
+    <string name="see_all">See all</string>
+    <string name="my_cart">My Cart</string>
+    <string name="empty_cart_title">Your cart is empty 😔</string>
+    <string name="browse_dishes">Browse Dishes</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="delivery_fee">Delivery fee</string>
+    <string name="free_delivery">Free Delivery 🎉</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="order_placed">Order Placed! 🎉</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Are you sure you want to logout?</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="added_to_cart">Added! ✓</string>
+    <string name="search_hint">Search dishes…</string>
+    <string name="greeting">Hey %1$s 👋</string>
+    <string name="parse_not_configured">Account saved on this device. You can login with the same email and password.</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+    <string name="my_profile">My Profile</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="phone_optional">Phone</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Profile updated ✓</string>
+    <string name="banner_image">Promo banner</string>
+    <string name="banner_title_1">Hot Pizza Deals 🍕</string>
+    <string name="banner_title_2">Juicy Burgers 🍔</string>
+    <string name="banner_unsplash_1">https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</string>
+    <string name="banner_unsplash_2">https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</string>
+    <string name="back">Back</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_favorites">Favorites</string>
+    <string name="filter_drinks">Drinks</string>
+    <string name="filter_sweets">Sweets</string>
+    <string name="filter_meals">Meals</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="added_to_favorites">Added to favorites ❤️</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+    <string name="my_orders">My Orders</string>
+    <string name="no_orders_yet">No orders yet. Confirm a cart order first.</string>
+    <string name="settings">Settings</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="app_version_info">Foodie v1.0 — UI features on device only</string>
+    <string name="continue_shopping">Continue Shopping</string>
+    <string name="order_id_label">Order: %1$s</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    <string name="get_started">Get Started</string>
+    <string name="onboarding_title_1">Order Delicious Food</string>
+    <string name="onboarding_desc_1">Browse dishes and add to cart in seconds.</string>
+    <string name="onboarding_title_2">Fast Cart &amp; Checkout</string>
+    <string name="onboarding_desc_2">Swipe to remove items and confirm your order easily.</string>
+    <string name="onboarding_title_3">Save Your Favorites</string>
+    <string name="onboarding_desc_3">Tap the heart on any dish you love.</string>
+</resources>

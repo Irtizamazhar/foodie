@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <variable
+            name="cartObject"
+            type="com.example.fooddeliveryapp.data.entity.SepetYemekler" />
+    </data>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardViewCartItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="6dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imageViewCartItem"
+                android:layout_width="@dimen/cart_image_size"
+                android:layout_height="@dimen/cart_image_size"
+                android:scaleType="centerCrop"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:srcCompat="@tools:sample/avatars" />
+
+            <ImageView
+                android:id="@+id/imageViewDeleteItem"
+                android:layout_width="@dimen/touch_target_min"
+                android:layout_height="@dimen/touch_target_min"
+                android:contentDescription="Delete"
+                android:padding="12dp"
+                android:src="@drawable/icon_delete"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:tint="@color/errorRed" />
+
+            <TextView
+                android:id="@+id/textViewItemName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="@{cartObject.yemek_adi}"
+                android:textColor="@color/textPrimary"
+                android:textSize="15sp"
+                app:layout_constraintEnd_toStartOf="@+id/imageViewDeleteItem"
+                app:layout_constraintStart_toEndOf="@+id/imageViewCartItem"
+                app:layout_constraintTop_toTopOf="@+id/imageViewCartItem" />
+
+            <TextView
+                android:id="@+id/textViewFixed1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif"
+                android:text="Unit:"
+                android:textColor="@color/textSecondary"
+                android:textSize="13sp"
+                app:layout_constraintStart_toEndOf="@+id/imageViewCartItem"
+                app:layout_constraintTop_toBottomOf="@+id/textViewItemName" />
+
+            <TextView
+                android:id="@+id/textViewItemPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:fontFamily="sans-serif"
+                android:text='@{String.format("₺ %s", cartObject.yemek_fiyat)}'
+                android:textColor="@color/textSecondary"
+                android:textSize="13sp"
+                app:layout_constraintBottom_toBottomOf="@+id/textViewFixed1"
+                app:layout_constraintStart_toEndOf="@+id/textViewFixed1"
+                app:layout_constraintTop_toTopOf="@+id/textViewFixed1" />
+
+            <TextView
+                android:id="@+id/textViewFixed2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif"
+                android:text="Qty:"
+                android:textColor="@color/textSecondary"
+                android:textSize="13sp"
+                app:layout_constraintStart_toEndOf="@+id/imageViewCartItem"
+                app:layout_constraintTop_toBottomOf="@+id/textViewFixed1" />
+
+            <TextView
+                android:id="@+id/textViewItemQuantity"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/bg_search_bar"
+                android:fontFamily="sans-serif-medium"
+                android:paddingStart="8dp"
+                android:paddingTop="2dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="2dp"
+                android:text="@{String.valueOf(cartObject.yemek_siparis_adet)}"
+                android:textColor="@color/textPrimary"
+                android:textSize="12sp"
+                app:layout_constraintBottom_toBottomOf="@+id/textViewFixed2"
+                app:layout_constraintStart_toEndOf="@+id/textViewFixed2"
+                app:layout_constraintTop_toTopOf="@+id/textViewFixed2" />
+
+            <TextView
+                android:id="@+id/textViewItemTotalPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:text='@{String.format("₺ %s", cartObject.yemek_fiyat * cartObject.yemek_siparis_adet)}'
+                android:textColor="@color/accentOrange"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</layout>
